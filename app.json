@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Tamrna",
+    "slug": "tamrna-uae-date-culture-explorer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.jpg",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#FAF3E0"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tamrna.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Tamrna needs camera access to scan and identify dates.",
+        "NSPhotoLibraryUsageDescription": "Tamrna needs access to your photos to identify dates."
+      }
+    },
+    "android": {
+      "package": "com.tamrna.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.jpg",
+        "backgroundColor": "#FAF3E0"
+      },
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-status-bar",
+      "expo-audio"
+    ]
+  }
+}

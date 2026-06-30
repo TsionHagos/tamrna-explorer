@@ -1,0 +1,8 @@
+{
+  "name": "Tamrna - UAE Date Culture Explorer",
+  "description": "An AI-powered mobile application to explore, identify, and visit the rich variety of date species across the 7 emirates of the UAE.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
