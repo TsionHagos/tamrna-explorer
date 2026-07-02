@@ -1,7 +1,7 @@
 const { GoogleGenAI } = require('@google/genai');
 
 async function test() {
-  const ai = new GoogleGenAI({ apiKey: "AIzaSyD3r9NixXjq4dGSTMWY63yi_OjWMKMgGsM" });
+  const ai = new GoogleGenAI({ apiKey: "YOUR_API_KEY_HERE" });
   try {
     const response = await ai.models.generateContent({
       model: "gemini-2.5-flash-preview-tts",
